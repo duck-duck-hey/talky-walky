@@ -1,0 +1,80 @@
+.home-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  gap: var(--twk-gap-4);
+}
+
+.create-room-section, .room-list-section {
+  background-color: var(--twk-surface);
+  padding: var(--twk-gap-4);
+  border-radius: var(--twk-radius);
+  box-shadow: var(--twk-shadow);
+}
+
+.create-room-form {
+  display: flex;
+  gap: var(--twk-gap-2);
+}
+
+.room-input {
+  flex-grow: 1;
+  font-size: 1.1rem;
+}
+
+.create-button {
+  white-space: nowrap;
+}
+
+.room-list {
+  display: grid;
+  gap: var(--twk-gap-2);
+}
+
+.room-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--twk-gap-2) var(--twk-gap-3);
+  background-color: var(--twk-bg);
+  border: 1px solid var(--twk-border);
+  border-radius: var(--twk-radius);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.room-card:hover {
+  background-color: var(--twk-surface);
+  box-shadow: 0 0 0 1px var(--twk-primary);
+}
+
+.room-card-info {
+  display: flex;
+  align-items: center;
+  gap: var(--twk-gap-3);
+}
+
+.room-card-slug {
+  font-weight: 500;
+}
+
+.room-card-participants {
+  display: flex;
+  align-items: center;
+  gap: var(--twk-gap-1);
+  color: var(--twk-text-weak);
+}
+
+.room-card-participants .icon {
+  font-size: 1.2rem;
+}
+
+.lock-icon {
+  color: var(--twk-text-weak);
+}
+
+.empty-state {
+  text-align: center;
+  padding: var(--twk-gap-4);
+  color: var(--twk-text-weak);
+}

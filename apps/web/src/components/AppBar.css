@@ -1,0 +1,59 @@
+.app-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--twk-gap-2) var(--twk-gap-4);
+  background-color: var(--twk-surface);
+  border-bottom: 1px solid var(--twk-border);
+  height: 64px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--twk-gap-2);
+  text-decoration: none;
+  color: var(--twk-text);
+}
+
+.logo {
+  width: 32px;
+  height: 32px;
+  background-color: var(--twk-primary); /* Placeholder */
+  border-radius: 50%;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--twk-gap-1);
+}
+
+.icon-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
+  color: var(--twk-text-weak);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.icon-button:hover {
+  background-color: var(--twk-border);
+  color: var(--twk-text);
+}
+
+.icon-button .icon {
+  font-size: 24px;
+}

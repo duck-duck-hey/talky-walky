@@ -1,0 +1,15 @@
+{
+  "name": "talky-wolky",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter \"./apps/*\" --parallel dev",
+    "build:all": "pnpm --filter \"./apps/*\" --parallel build",
+    "lint": "pnpm --filter \"./apps/*\" --parallel lint",
+    "test": "pnpm --filter \"./apps/*\" --parallel test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.2.2"
+  },
+  "packageManager": "pnpm@8.6.3"
+}

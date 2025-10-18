@@ -1,0 +1,32 @@
+.twk-ptt {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: var(--twk-primary);
+  color: #FFF;
+  display: grid;
+  place-items: center;
+  box-shadow: var(--twk-shadow);
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+  outline: none;
+  border: none;
+  position: relative;
+  -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile */
+}
+
+.twk-ptt:hover:not(:active) {
+  background: var(--twk-primary-ink);
+}
+
+.twk-ptt:active, .twk-ptt.talking {
+  transform: scale(.98);
+  background: var(--twk-primary-ink);
+}
+
+.twk-ptt:focus-visible {
+  box-shadow: var(--twk-shadow), var(--twk-focus);
+}
+
+.twk-ptt .icon {
+  font-size: 44px;
+}

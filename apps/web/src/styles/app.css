@@ -1,0 +1,114 @@
+/* Reset and base styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: var(--twk-bg);
+  color: var(--twk-text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--transition-std), color var(--transition-std);
+}
+
+/* App layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+main {
+  flex-grow: 1;
+  padding: var(--twk-gap-4);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: var(--twk-gap-2);
+}
+
+p {
+  margin-bottom: var(--twk-gap-3);
+}
+
+a {
+  color: var(--twk-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Form elements */
+input, button, select, textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  border-radius: var(--twk-radius);
+  border: 1px solid var(--twk-border);
+  padding: var(--twk-gap-1) var(--twk-gap-2);
+  background-color: var(--twk-surface);
+  color: var(--twk-text);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+input:focus, button:focus-visible, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--twk-primary);
+  box-shadow: var(--twk-focus);
+}
+
+button {
+  cursor: pointer;
+  background-color: var(--twk-primary);
+  color: #fff;
+  border-color: var(--twk-primary);
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: var(--twk-primary-ink);
+}
+
+/* Utility classes */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Material Symbols Outlined font */
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
